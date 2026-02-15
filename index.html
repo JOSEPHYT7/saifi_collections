@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Saifi Collections — premium fashion essentials from Kurnool, India. Watches, Shoes, Goggles." />
+    <title>Saifi Collections — Premium Fashion Essentials</title>
+
+    <!-- Google Fonts (modern + luxury-inspired) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top progress bar (subtle premium detail) -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="header" id="top">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Saifi Collections home">
+          <img class="brand__logo" src="assets/logo.png" alt="Saifi Collections logo" />
+          <span class="brand__text">
+            <span class="brand__name">Saifi</span>
+            <span class="brand__sub">Collections</span>
+          </span>
+        </a>
+
+        <button class="nav__toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="nav__toggleLines" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" id="navLinks">
+          <a class="nav__link" href="#home">Home</a>
+          <a class="nav__link" href="#shop">Shop</a>
+          <a class="nav__link" href="#categories">Categories</a>
+          <a class="nav__link" href="#testimonials">Reviews</a>
+          <a class="nav__link" href="#contact">Contact</a>
+        </div>
+
+        <div class="nav__actions">
+          <button class="iconBtn" id="openCartBtn" type="button" aria-label="Open cart">
+            <span class="iconBtn__icon" aria-hidden="true">
+              <!-- Minimal cart icon -->
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 6h15l-1.5 8.5a2 2 0 0 1-2 1.7H9a2 2 0 0 1-2-1.7L5 3H2" />
+                <path d="M9.5 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" />
+                <path d="M17.5 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" />
+              </svg>
+            </span>
+            <span class="iconBtn__badge" id="cartCountBadge" aria-label="Cart items">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__grid">
+          <div class="hero__copy reveal">
+            <div class="pill">
+              <span class="pill__dot" aria-hidden="true"></span>
+              Instagram-first luxury from <strong>Kurnool</strong>
+            </div>
+            <h1 class="hero__title">
+              Premium style.<br />
+              <span class="hero__titleAccent">Instant confidence.</span>
+            </h1>
+            <p class="hero__subtitle">
+              Saifi Collections brings curated <strong>watches</strong>, <strong>shoes</strong>, and <strong>goggles</strong> for young fashion lovers.
+              Designed to look premium, feel trustworthy, and shop fast.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#shop">
+                Shop Now
+                <span class="btn__shine" aria-hidden="true"></span>
+              </a>
+              <a class="btn btn--ghost" href="#categories">Explore Categories</a>
+            </div>
+
+            <div class="hero__meta">
+              <div class="stat">
+                <div class="stat__value">4.8/5</div>
+                <div class="stat__label">Customer rating</div>
+              </div>
+              <div class="stat">
+                <div class="stat__value">Fast</div>
+                <div class="stat__label">DM-to-delivery</div>
+              </div>
+              <div class="stat">
+                <div class="stat__value">Secure</div>
+                <div class="stat__label">Trusted checkout</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__showcase reveal">
+            <div class="glassCard heroCard">
+              <div class="heroCard__tag">New Drop</div>
+              <div class="heroCard__imgWrap">
+                <img
+                  class="heroCard__img"
+                  src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1400&q=80"
+                  alt="Premium watch on minimal background"
+                  loading="lazy"
+                />
+              </div>
+              <div class="heroCard__info">
+                <div>
+                  <div class="heroCard__title">Midnight Chrono</div>
+                  <div class="heroCard__sub">Black steel • gold accents</div>
+                </div>
+                <div class="heroCard__price">₹2,499</div>
+              </div>
+            </div>
+
+            <div class="miniStack">
+              <div class="miniCard">
+                <img
+                  src="https://images.unsplash.com/photo-1528701800489-20be3c7ea8c2?auto=format&fit=crop&w=800&q=80"
+                  alt="Sneakers in premium lighting"
+                  loading="lazy"
+                />
+                <div class="miniCard__label">Shoes</div>
+              </div>
+              <div class="miniCard">
+                <img
+                  src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80"
+                  alt="Stylish sunglasses close up"
+                  loading="lazy"
+                />
+                <div class="miniCard__label">Goggles</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PRODUCTS -->
+      <section class="section section--tight" aria-labelledby="featuredTitle">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title" id="featuredTitle">Featured picks</h2>
+            <p class="section__subtitle">Premium-looking essentials—perfect for Instagram fits.</p>
+          </div>
+
+          <div class="productsGrid reveal" id="featuredGrid" aria-label="Featured products">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="section" id="categories" aria-labelledby="categoriesTitle">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title" id="categoriesTitle">Shop by category</h2>
+            <p class="section__subtitle">Curated drops. Clean. Bold. Premium.</p>
+          </div>
+
+          <div class="categoryGrid reveal">
+            <a class="categoryCard" href="#shop" data-filter="watches" aria-label="Shop Watches">
+              <div class="categoryCard__bg categoryCard__bg--watches" aria-hidden="true"></div>
+              <div class="categoryCard__content">
+                <div class="categoryCard__title">Watches</div>
+                <div class="categoryCard__desc">Steel, leather, and statement dials.</div>
+                <span class="categoryCard__cta">Explore</span>
+              </div>
+            </a>
+            <a class="categoryCard" href="#shop" data-filter="shoes" aria-label="Shop Shoes">
+              <div class="categoryCard__bg categoryCard__bg--shoes" aria-hidden="true"></div>
+              <div class="categoryCard__content">
+                <div class="categoryCard__title">Shoes</div>
+                <div class="categoryCard__desc">Street-ready comfort with premium vibe.</div>
+                <span class="categoryCard__cta">Explore</span>
+              </div>
+            </a>
+            <a class="categoryCard" href="#shop" data-filter="goggles" aria-label="Shop Goggles">
+              <div class="categoryCard__bg categoryCard__bg--goggles" aria-hidden="true"></div>
+              <div class="categoryCard__content">
+                <div class="categoryCard__title">Goggles</div>
+                <div class="categoryCard__desc">Sharp frames that upgrade any look.</div>
+                <span class="categoryCard__cta">Explore</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOP -->
+      <section class="section" id="shop" aria-labelledby="shopTitle">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title" id="shopTitle">Shop</h2>
+            <p class="section__subtitle">Filters + quick view + cart drawer. Prototype-ready for backend integration.</p>
+          </div>
+
+          <div class="shopBar reveal">
+            <div class="filterPills" role="tablist" aria-label="Category filters">
+              <button class="filterPill is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button class="filterPill" type="button" data-filter="watches" role="tab" aria-selected="false">Watches</button>
+              <button class="filterPill" type="button" data-filter="shoes" role="tab" aria-selected="false">Shoes</button>
+              <button class="filterPill" type="button" data-filter="goggles" role="tab" aria-selected="false">Goggles</button>
+            </div>
+
+            <div class="shopBar__right">
+              <div class="hint">
+                <span class="hint__dot" aria-hidden="true"></span>
+                Tip: click <strong>Quick View</strong> to preview details.
+              </div>
+            </div>
+          </div>
+
+          <div class="productsGrid reveal" id="shopGrid" aria-label="Shop products">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTAGRAM-STYLE GRID -->
+      <section class="section section--tight" aria-labelledby="igTitle">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title" id="igTitle">Instagram preview</h2>
+            <p class="section__subtitle">A premium grid that feels native to social shopping.</p>
+          </div>
+
+          <div class="igGrid reveal" aria-label="Instagram style preview">
+            <!-- Purely visual grid (no backend) -->
+            <a class="igTile" href="#shop" aria-label="Preview tile 1">
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+                alt="Shoes lifestyle shot"
+                loading="lazy"
+              />
+              <span class="igTile__overlay" aria-hidden="true">
+                <span class="igTile__badge">New</span>
+              </span>
+            </a>
+            <a class="igTile" href="#shop" aria-label="Preview tile 2">
+              <img
+                src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=80"
+                alt="Watch close up"
+                loading="lazy"
+              />
+              <span class="igTile__overlay" aria-hidden="true"></span>
+            </a>
+            <a class="igTile" href="#shop" aria-label="Preview tile 3">
+              <img
+                src="https://images.unsplash.com/photo-1509695507497-903c140c43b0?auto=format&fit=crop&w=900&q=80"
+                alt="Sunglasses fashion shot"
+                loading="lazy"
+              />
+              <span class="igTile__overlay" aria-hidden="true">
+                <span class="igTile__badge igTile__badge--gold">Best</span>
+              </span>
+            </a>
+            <a class="igTile" href="#shop" aria-label="Preview tile 4">
+              <img
+                src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80"
+                alt="Fashion accessories"
+                loading="lazy"
+              />
+              <span class="igTile__overlay" aria-hidden="true"></span>
+            </a>
+            <a class="igTile igTile--wide" href="#shop" aria-label="Preview tile 5">
+              <img
+                src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1400&q=80"
+                alt="Premium watch flatlay"
+                loading="lazy"
+              />
+              <span class="igTile__overlay" aria-hidden="true">
+                <span class="igTile__badge">Drop</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section" id="testimonials" aria-labelledby="testimonialsTitle">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title" id="testimonialsTitle">Loved by buyers</h2>
+            <p class="section__subtitle">Trust-building, Instagram-friendly social proof.</p>
+          </div>
+
+          <div class="testimonials reveal" aria-label="Customer testimonials">
+            <article class="quoteCard">
+              <div class="quoteCard__stars" aria-label="5 star rating">★★★★★</div>
+              <p class="quoteCard__text">
+                “The watch looks even better in person. Packaging felt premium and the delivery updates were smooth.”
+              </p>
+              <div class="quoteCard__meta">
+                <div class="avatar" aria-hidden="true">A</div>
+                <div>
+                  <div class="quoteCard__name">Ayesha</div>
+                  <div class="quoteCard__sub">Kurnool</div>
+                </div>
+              </div>
+            </article>
+            <article class="quoteCard">
+              <div class="quoteCard__stars" aria-label="5 star rating">★★★★★</div>
+              <p class="quoteCard__text">
+                “Shoes are super comfortable and the style is exactly what I wanted for reels. Great quality for the price.”
+              </p>
+              <div class="quoteCard__meta">
+                <div class="avatar" aria-hidden="true">R</div>
+                <div>
+                  <div class="quoteCard__name">Rohit</div>
+                  <div class="quoteCard__sub">Hyderabad</div>
+                </div>
+              </div>
+            </article>
+            <article class="quoteCard">
+              <div class="quoteCard__stars" aria-label="5 star rating">★★★★☆</div>
+              <p class="quoteCard__text">
+                “Goggles are classy and sturdy. Customer support replied fast on Instagram. 10/10 would recommend.”
+              </p>
+              <div class="quoteCard__meta">
+                <div class="avatar" aria-hidden="true">S</div>
+                <div>
+                  <div class="quoteCard__name">Sana</div>
+                  <div class="quoteCard__sub">Bengaluru</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER / CONTACT -->
+      <footer class="footer" id="contact">
+        <div class="container footer__grid">
+          <div class="footer__brand">
+            <div class="footer__logo">
+              <img class="brand__logo" src="assets/logo.png" alt="Saifi Collections logo" />
+              <div>
+                <div class="footer__name">Saifi Collections</div>
+                <div class="footer__sub">Kurnool, India • Instagram-based</div>
+              </div>
+            </div>
+            <p class="footer__desc">
+              Premium fashion essentials with a clean, luxury-inspired vibe. This is a frontend-only prototype ready for future backend integration.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <div class="footer__title">Contact</div>
+            <a class="footer__link" href="tel:+910000000000">Phone: +91 00000 00000</a>
+            <a class="footer__link" href="mailto:saificollections@example.com">Email: saificollections@example.com</a>
+            <div class="footer__muted">Hours: 10am – 8pm IST</div>
+          </div>
+
+          <div class="footer__col">
+            <div class="footer__title">Social</div>
+            <a class="footer__link" href="#" aria-label="Instagram link (placeholder)">Instagram</a>
+            <a class="footer__link" href="#" aria-label="WhatsApp link (placeholder)">WhatsApp</a>
+            <a class="footer__link" href="#" aria-label="YouTube link (placeholder)">YouTube</a>
+          </div>
+
+          <div class="footer__col">
+            <div class="footer__title">Quick links</div>
+            <a class="footer__link" href="#shop">Shop</a>
+            <a class="footer__link" href="#categories">Categories</a>
+            <a class="footer__link" href="#testimonials">Reviews</a>
+            <a class="footer__link" href="#top">Back to top</a>
+          </div>
+        </div>
+
+        <div class="container footer__bottom">
+          <div class="footer__fineprint">© <span id="year"></span> Saifi Collections. All rights reserved.</div>
+          <div class="footer__fineprint">Prototype UI • No backend • Dummy checkout</div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Overlay (shared for cart + modal) -->
+    <div class="overlay" id="overlay" hidden></div>
+
+    <!-- CART DRAWER -->
+    <aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="drawer__head">
+        <div>
+          <div class="drawer__title">Your Cart</div>
+          <div class="drawer__sub" id="cartSub">0 items</div>
+        </div>
+        <button class="iconBtn iconBtn--ghost" id="closeCartBtn" type="button" aria-label="Close cart">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer__body" id="cartItems" aria-label="Cart items">
+        <!-- Injected by JS -->
+      </div>
+
+      <div class="drawer__foot">
+        <div class="totalRow">
+          <span>Total</span>
+          <strong id="cartTotal">₹0</strong>
+        </div>
+        <button class="btn btn--primary btn--full" id="checkoutBtn" type="button">
+          Checkout
+          <span class="btn__shine" aria-hidden="true"></span>
+        </button>
+        <div class="drawer__note">Prototype checkout: shows a dummy alert.</div>
+      </div>
+    </aside>
+
+    <!-- QUICK VIEW MODAL -->
+    <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Product details">
+      <div class="modal__panel" role="document">
+        <div class="modal__head">
+          <div class="modal__title" id="modalTitle">Product</div>
+          <button class="iconBtn iconBtn--ghost" id="closeModalBtn" type="button" aria-label="Close product details">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal__content">
+          <div class="modal__media">
+            <img id="modalImage" src="" alt="" />
+          </div>
+          <div class="modal__info">
+            <div class="modal__price" id="modalPrice">₹0</div>
+            <p class="modal__desc" id="modalDesc">Description</p>
+
+            <!-- Size options only shown for shoes (prototype) -->
+            <div class="sizeBlock" id="sizeBlock" hidden>
+              <div class="sizeBlock__label">Size</div>
+              <div class="sizeBlock__row" id="sizeOptions" aria-label="Size options">
+                <!-- Injected by JS -->
+              </div>
+              <div class="sizeBlock__hint">Tip: sizes are saved per cart item (prototype behavior).</div>
+            </div>
+
+            <div class="modal__actions">
+              <button class="btn btn--primary" id="modalAddBtn" type="button">
+                Add to Cart
+                <span class="btn__shine" aria-hidden="true"></span>
+              </button>
+              <button class="btn btn--ghost" id="modalShopBtn" type="button">Continue Shopping</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
